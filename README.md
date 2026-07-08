@@ -31,38 +31,6 @@ A simple and lightweight Notes Application built with **Node.js**, **Express.js*
 └── README.md
 ```
 
-## 📦 Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/your-repository.git
-```
-
-2. Navigate to the project directory
-
-```bash
-cd your-repository
-```
-
-3. Install dependencies
-
-```bash
-npm install
-```
-
-4. Start the server
-
-```bash
-node index.js
-```
-
-5. Open your browser and visit:
-
-```text
-http://localhost:3000
-```
-
 ## 📚 What I Learned
 
 Through this project, I practiced:
