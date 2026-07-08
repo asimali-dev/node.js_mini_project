@@ -1,0 +1,1 @@
+Today I practiced building a simple Notes application using Node.js, Express, EJS, and the File System (fs) module. I learned how to create notes, save them as text files, read file contents, and display them dynamically. My next goal is to add edit and delete functionality to the application.
